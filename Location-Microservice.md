@@ -1,5 +1,5 @@
 Input:
-`"sections":
+"sections":
         [{
             "section_id": "LOCATION",
             "chicklets": [{
@@ -68,11 +68,9 @@ Input:
                           }]
 
         }]
-` 
-
 
 Output
-`{
+{
     "SourceNodeType": "Location",
     "SourceNodeProperty": {
         "City": "Bangalore",
@@ -89,4 +87,4 @@ Output
     },
 
     "Message": "Create"
-}`
+}
