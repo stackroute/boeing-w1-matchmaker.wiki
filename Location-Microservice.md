@@ -1,4 +1,4 @@
-![](https://github.com/vikramIH/html/blob/79c157860abef085720662b1c93af65b46ae81ef/Untitled%20Diagram.jpg?raw=true)
+![](https://github.com/vikramIH/Exercises-HTML-CSS/blob/82e7f3385bdf83f4523b971c5a070726bc070f86/Untitled%20Diagram.jpg?raw=true)
 
 Input:
 "sections":
