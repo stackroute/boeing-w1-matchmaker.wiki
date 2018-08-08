@@ -1,6 +1,7 @@
 Input Model : 
 {
-	"id": "1",
+	"profileId": "1",
+	"projectId": "1",
 	"projectAt": "TCS",
 	"role": "Manager",
 	"department": "IT",
