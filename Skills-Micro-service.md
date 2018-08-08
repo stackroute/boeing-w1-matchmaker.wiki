@@ -1,6 +1,7 @@
 ![](https://github.com/Rajsrdjnaik/Assignment_2/blob/master/Untitled%20Diagram.png)
 Input:
 
+{
 "sections": [{
             "section_id": "SKILLS",
             "chicklets": [{
@@ -23,6 +24,7 @@ Input:
                     }
 		}]
             }]
+}
 
 Output:
 
