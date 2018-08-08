@@ -35,12 +35,10 @@ Output:
 			"level": "5"
 		    },
 		    "TragetNodeType": "Profile",
-		    "TargetNodeProperty": {
-			"TargetNodeProperty": {"id":"1"}
-		    },
-		    "RelationshipName": "",
+		    "TargetNodeProperty":{"id":"1"},
+		    "RelationshipName": "has_skill",
 		    "RelationshipProperty": {
-			"ExperienceWeight": "5"
+			"weight": "5"
 		    },
 		    "Message": "Create"
 		}
