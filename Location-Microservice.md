@@ -1,5 +1,8 @@
 Input:
- "sections":
+ 
+					    
+					    
+"sections":
         [{
             "section_id": "LOCATION",
             "chicklets": [{
@@ -9,8 +12,7 @@ Input:
 					    "profile_id": {
 						"value": "2"
 					    },
-					    
-					    "Address": {
+                                            "Address": {
 						"value": "No.123, 7th Block, Kormangala",
                                                 "question": "I live at"
 					    }
