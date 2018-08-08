@@ -1,5 +1,6 @@
-## 
+
 ***
+##Input
 
   {              "profileId": "1",
 		"qualification": "Bachelors of Technology",
@@ -13,9 +14,9 @@
 
 
 
-##Output
 
 ***
+##Output
 
 {
 	"SourceNodeType": "Academics",
