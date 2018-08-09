@@ -2,7 +2,7 @@
 ![](https://github.com/shaheed10/Project_images/blob/master/Untitled%20Diagram.png)
 
 ***
-***javascript
+
 Input:
 
 {
@@ -15,7 +15,7 @@ Input:
 }
 
 ***
-***javascript
+
 
 Output:
 
@@ -38,4 +38,4 @@ Output:
 	},
 	"Message": "Create"
 }
-***javascript
+***
