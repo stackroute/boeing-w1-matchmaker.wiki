@@ -1,6 +1,6 @@
 ![](https://github.com/vikramIH/Exercises-HTML-CSS/blob/8b69ac03273868c15b455a369453cbbd0568fee7/Untitled%20Diagram.jpg?raw=true)
 
-Input:
+*Input:*
 "sections":
         [{
             "section_id": "LOCATION",
