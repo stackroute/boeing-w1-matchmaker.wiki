@@ -23,7 +23,7 @@ Sectional View
 				{
 					"chickletid": "Institute",
 					"chicklet_data": {
-						"InstituteName: {
+						"InstituteName": {
 						"value": "NIT Warangal",
 						"question": "Which college did you Study in ?"
 					}
