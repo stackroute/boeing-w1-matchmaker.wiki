@@ -87,4 +87,21 @@ RUN sh -c 'touch /src/user.jar'
 
 ENTRYPOINT ["java","-jar","/src/user.jar"]
 
+
+//DockerCompose file
+version: '2.1'
+
+services:
+
+  exp-service:
+    build: experience-microservice/
+    image: exp-service
+    restart: always
+    network_mode: "host"
+    hostname: localhost
+    ports:
+      - 8080:8080
+    healthcheck:
+      test: "exit 0"
+
 ```
