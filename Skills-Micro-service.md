@@ -2,14 +2,15 @@
 Input:
 
 {
-"sections": [{
+"sections": [
+            {"profile_id":{
+		        "value": "2", 
+            }
             "section_id": "SKILLS",
             "chicklets": [{
                 "chickletid": "SKILL",
                 "chicklet_data": {
-                    "profile_id":{
-		        "value": "2", 
-		    },
+                    ,
 		    "skill": {
                         "value": "Angular ", "question":"please specify the skill"
                     },
