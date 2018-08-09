@@ -1,7 +1,7 @@
 
 
 Sectional View
-
+```javascript
 "sections": [{
 		"section_id": "ACADEMICS",
 		"profile_id": {
@@ -56,19 +56,27 @@ Sectional View
 
 Output
 
-{ "SourceNodeType":"Academics",
-  "SourceNodeProperty":{"profileId":"1",
-"title":"Engineering",
-"level":"UG",
-"instituteName":"NITW",
-"location":"Warangal",
-"joiningYear":"2014",
-"completionYear":"2018",
-"stream":"CSE",
-"grade":"78"},
-"TargetNodeType":"Profile",
-"TargetNodeProperty":{"id":"1"},
-"RelationshipName":"",
- "RelationshipProperty":{
-  "AcademicsWeight":"5"},
-"Message":"Create"}
+{
+	"SourceNodeType": "Academics",
+	"SourceNodeProperty": {
+		"profileId": "1",
+		"title": "Engineering",
+		"level": "UG",
+		"instituteName": "NITW",
+		"location": "Warangal",
+		"joiningYear": "2014",
+		"completionYear": "2018",
+		"stream": "CSE",
+		"grade": "78"
+	},
+	"TargetNodeType": "Profile",
+	"TargetNodeProperty": {
+		"id": "1"
+	},
+	"RelationshipName": "",
+	"RelationshipProperty": {
+		"AcademicsWeight": "5"
+	},
+	"Message": "Create"
+}
+```
