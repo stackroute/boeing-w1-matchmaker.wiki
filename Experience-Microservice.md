@@ -9,7 +9,7 @@ Input:
 			"chicklets": [{
 					"chickletid": "WORKEXPERIENCE",
 					"chicklet_data": {
-						"profile_id": {
+						"profileId": {
 							"value": "1"
 						},
 						"organizationName": {
