@@ -46,7 +46,7 @@ Output:
 	"SourceNodeProperty": {
 		"profileId": "1",
 		"organizationName": "Morgan Stanley",
-		"Role": "software Developer",
+		"role": "software Developer",
 		"startDate": "01/06/2009",
 		"endDate": "01/09/2015"
 	},
