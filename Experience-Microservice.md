@@ -79,7 +79,7 @@ RUN mkdir /src
 
 WORKDIR /src
 
-ADD target/experience-microservice-0.0.1-SNAPSHOT.jar /src/user.jar
+COPY target/experience-microservice-0.0.1-SNAPSHOT.jar /src/user.jar
 
 EXPOSE 8080
 
